@@ -4,8 +4,10 @@
 </h1> 
 
 <p align="center">
-  <b>Junior Backend Developer (FastAPI) • Data Analyst (Pandas/SQL)</b><br/>
+  <b>Junior Data Engineer  • Data Analyst (Pandas/SQL)</b><br/>
   MySQL (primary) • PostgreSQL • Docker • REST APIs • Dashboards
+    Volgograd, Russia · Office, hybrid or remote
+
 </p>
 
 <p align="center">
@@ -27,38 +29,43 @@
   <img src="https://komarev.com/ghpvc/?username=ALBADWIMAJID&label=Profile%20views&color=0e75b6&style=flat" />
 </p>
 
+## About
+ 
+Master's student in Computer Science and Engineering at Volgograd State Technical University (expected 2028).
+ 
+I work on **data pipelines**: I have validated and cleaned large datasets with **PySpark** on **HDFS/YARN**, loaded tables into **Apache Iceberg**, and built data-quality checks. I also work with **SQL databases** (MySQL, PostgreSQL, ClickHouse) and **Docker**.
+ 
+- **Big data:** PySpark, Hadoop (HDFS, YARN), Apache Iceberg
+- **Databases:** MySQL (primary), PostgreSQL, ClickHouse
+- **Orchestration and CI/CD:** Apache Airflow, GitLab CI/CD
+- **Delivery:** Dockerized projects with clear documentation
+ 
 ---
-
-## Profile
-I build **REST APIs** with **FastAPI** and work with **SQL-backed services**, with a focus on:
-- **Databases:** MySQL (primary), PostgreSQL (secondary)
-- **Data workflows:** Pandas + SQL (cleaning, analysis, reporting)
-- **Delivery:** Dockerized demos + clear documentation
-
-I also explore **AI/RAG** projects as a secondary track.
-
+ 
+## Looking for
+ 
+I'm currently looking for a **Junior Data Engineer** role or internship where I can contribute to:
+- ETL pipelines, data cleaning and data-quality checks
+- Spark, Iceberg and SQL databases
+- Reproducible runs and documentation (Docker)
+ 
 ---
-
-## What I’m Looking For (Junior Role)
-I’m currently looking for a **Junior Backend / Data role** where I can contribute to:
-- FastAPI services, SQL databases, and API integrations
-- Data processing and analytics (Pandas/SQL)
-- Practical engineering: docs, reproducible runs (Docker), and basic testing
-
+ 
+## Featured projects
+ 
+- **Data quality check: NYC Yellow Taxi.** PySpark on HDFS/YARN. Validated 24 Parquet files and processed 277,171,036 records.
+ 
+- **Car data cleaning and loading into Apache Iceberg.** PySpark. Processed 9.3 GB, removed duplicates and loaded 1,620,824 records into an Iceberg table.
+ 
+- **Firewall log analysis.** Logstash, OpenSearch, Docker Compose. Loaded 74,626 events and built six visualizations in OpenSearch Dashboards.
+ 
+- **Sales and inventory system.** Python, Django, PostgreSQL. Implemented stock write-off in a PostgreSQL transaction with row locking; all 14 tests passed.
+ 
+- **Web platform for diabetes risk assessment (thesis).** FastAPI, Pydantic, SQLAlchemy, SQLite. Prepared 253,680 records with 21 features (CDC BRFSS) and compared three classification models.
+ 
+- **Other projects.** Medical institution database (MySQL, SQL queries) and a technical documentation scraper (Python, export to TXT, HTML and PDF).
+ 
 ---
-
-## Featured Projects
-- **Auto-Flashcards** — AI app that turns PDFs/videos/notes into spaced-repetition flashcards  
-  https://github.com/ALBADWIMAJID/Auto-Flashcards
-
-- **Student Assignment Platform** — multi-role dashboard UI for assignment workflows  
-  https://github.com/ALBADWIMAJID/student-assignment-platform
-
-- **RAG Telegram Bot** — retrieval + generation bot demo (ChromaDB + OpenAI)  
-  https://github.com/ALBADWIMAJID/rag-telegram-bot
-
----
-
 ## Core Stack
 <p>
   <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" />
@@ -69,6 +76,19 @@ I’m currently looking for a **Junior Backend / Data role** where I can contrib
   <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
+    <img src="https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-000000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache%20Iceberg-1F7BBF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black" />
+  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/ClickHouse-FFCC01?style=for-the-badge&logo=clickhouse&logoColor=black" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitLab%20CI%2FCD-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
 </p>
 
 **Frontend (when needed):**
